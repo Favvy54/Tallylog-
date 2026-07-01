@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Blues */
+  --color-primary: #00509d;
+  --color-primary-dark: #003f88; 
+  --color-primary-deep: #00296b;
+  --color-primary-light: #f8fafc;
+
+  /* Brand Golds & Accent */
+  --color-accent: #fdc500; 
+  --color-accent-light: #ffd500;
+  --color-badge-pill: #fffdee;
+  
+  /* Neutral Colors */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  --color-text-primary: #0f172a; 
+  --color-text-secondary: #64748b; 
+
+  /* States */
+  --color-success: #28a745;
+  --color-success-light: #defde5;
+  --color-error: #d60909;
+  --color-error-light: #fde9e9;
+
+  /* Borders */
+  --color-border: #ece8f0; 
+  --color-border-light: #f1f5f9;
+
+}
+
+.gradient{
+    
+  background: linear-gradient(135deg,  #00509d 0%, #fdc500 100% );
+}
